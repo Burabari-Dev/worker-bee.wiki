@@ -10,6 +10,11 @@ This solution is primarily targeted at a Software Company, it can be extended to
 ### FEATURE UPDATE (none)
 
 ### INITIAL FEATURES
+LEGEND
+---
+- Company -> Entity hosting and running the WorkerBee application
+- Client -> Entity giving Company work to complete
+
 #### Summary of Activities
 * A **client project** is created anytime a **client** contracts company to perform some work.
 * Company personnel (**Technical Mgr**) would divide the work into logical **jobs**.
@@ -29,11 +34,12 @@ The following image illustrates these features:
 * Every user would need to be authenticated before using the system.
 
 #### Summary of Entities
-* User/Employee
+* User/Employee/Personnel
+* User/Remote-Worker
 * Project
 * Job
 * Client
-* RemoteWorker
+* Work-Completion-Notice
 * Payment
 * Contract
 * Role
