@@ -15,16 +15,19 @@ LEGEND
 - Company -> Entity hosting and running the WorkerBee application
 - Client -> Entity giving Company work to complete
 
-#### Summary of Activities
-* A **client project** is created anytime a **client** contracts company to perform some work.
-* Company personnel (**Technical Mgr**) would divide the work into logical **jobs**.
-* Company personnel (**Project Mgr**) would assign jobs to remote workers based on skills and current workloads.
-* **Remote Worker** completes the job and notifies company.
-* Technical Mgr confirms that job is complete.
-* Company personnel (**Accountant**) pays Remote Worker.
-* Technical Mgr adds Remote Worker to the system, Remote Worker in initiation state (_cannot do work_).
-* Company **Lawyer** uploads work contract document to Remote Worker profile.
+#### Summary of Managed Activities
+* Company **Admin** sets up the application, setting the name and logo of the company, assigning **Privileges** to **Roles**, creating user accounts for company **Staff** and assigning roles to staff.
+* **Remote Worker** signs on and logs into the application. Remote worker in initiation state (_cannot do work_).
+* Remote worker set's up **personal profile**.
+* Company staff (Lawyer) uploads work contract document to remote worker profile.
 * Remote worker signs contract document, Remote Worker in active state (_can do work_).
+* Company staff (Technical Mgr) creates a **client project** anytime a **client** contracts company to perform some work.
+* Company staff (Technical Mgr) divides the project into logical **jobs**.
+* Company staff (Project Mgr) assigns jobs to remote workers based on skills and current workloads.
+* Remote worker completes the job and notifies company.
+* Company staff (Accountant, Project Mgr, Technical Mgr) is alerted of job completion
+* Technical Mgr confirms that job is complete.
+* Company staff (Accountant) pays Remote Worker.
 
 The following image illustrates these features:
 ![Remote Workers Overview](https://user-images.githubusercontent.com/78781848/159703266-53c7804b-0f67-4ffd-9d30-f62887c699c7.png)
@@ -33,8 +36,8 @@ The following image illustrates these features:
 * Related permissions would be grouped together in roles.
 * Every user would need to be authenticated before using the system.
 
-#### Summary of Entities
-* User/Employee/Personnel
+#### Summary of Model/Entities
+* User/Staff
 * User/Remote-Worker
 * Project
 * Job
