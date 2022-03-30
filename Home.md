@@ -27,7 +27,7 @@ LEGEND
 * Remote worker completes the job and notifies company.
 * Company staff (Accountant, Project Mgr, Technical Mgr) is alerted of job completion
 * Technical Mgr confirms that job is complete.
-* Company staff (Accountant) pays Remote Worker.
+* Company staff (Accountant) pays Remote Worker using integrated 3rd party payment providers.
 
 The following image illustrates these features:
 ![Remote Workers Overview](https://user-images.githubusercontent.com/78781848/159703266-53c7804b-0f67-4ffd-9d30-f62887c699c7.png)
