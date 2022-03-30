@@ -16,7 +16,7 @@ LEGEND
 - Client -> Entity giving Company work to complete
 
 #### Summary of Managed Activities
-* Company **Admin** sets up the application, setting the name and logo of the company, assigning **Privileges** to **Roles**, creating user accounts for company **Staff** and assigning roles to staff.
+* Company **Admin** sets up the application, setting the name and logo of the company, assigning **Privileges** to **Roles**, creating **User Accounts** for company **Staff** and assigning roles to staff.
 * **Remote Worker** signs on and logs into the application. Remote worker in initiation state (_cannot do work_).
 * Remote worker set's up **personal profile**.
 * Company staff (Lawyer) uploads work contract document to remote worker profile.
