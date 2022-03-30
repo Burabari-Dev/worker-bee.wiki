@@ -1,5 +1,5 @@
 ## Remote Workers Management Solution (_Alias **WorkerBee**_)
-Worker bee is a web application that aims to provide a solution for management of remote workers.
+WorkerBee is a web application that aims to provide a solution for management of remote workers.
 
 ### JUSTIFICATION
 Post COVID-19 pandemic, remote work has become a popular option for company hires. This in turn creates the need for an efficient way of managing these remote workers.
